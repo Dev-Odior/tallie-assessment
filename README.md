@@ -63,3 +63,19 @@ $ populate .env use .env.example for reference
 $ npm run dev
 
 ```
+
+## Postman Usage
+
+```bash
+
+$ import the collection: tallie-assessment.postman_collection.json
+
+$ set the environment in Postman
+
+$ access routes in folders;
+   - Restaurant
+   - Table
+   - Reservation
+   - Waitlist
+
+```
